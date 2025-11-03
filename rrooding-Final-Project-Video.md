@@ -8,22 +8,21 @@ See <TODO: insert link to video>
 
 The video demonstrates:
 
-Setup of widget X
-Connect to widget X using widget Y
-Show feature Z of Widget X
+* Raspberry Pi hardware with OpenSprinkler Pi (OSPi) board and USB drive connected
+* Navigating to the OSPi web interface from a browser
+* Activating a sprinkler zone and confirming real-time control
 
 ## Challenges
 
-My most difficult challenge when implementing this project were:
+My most difficult challenges when implementing this project were:
 
-Challenge 1
-Challenge 2
-...
+* Integrating USB hot-plug detection and auto-mounting in a minimal embedded environment
+* Modifying OSPi firmware to safely handle configuration on removable media without data loss
 
 ## Lessons Learned
 
 The most important topics I learned from this project were:
 
-Lesson 1
-Lesson 2
-...
+* How to use Buildroot to create tailored, minimal Linux systems for embedded hardware
+* The value of read-only filesystems for improving SD card longevity in remote deployments
+* Practical techniques for extending open-source firmware with custom I/O and storage logic
