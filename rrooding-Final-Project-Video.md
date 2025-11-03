@@ -4,7 +4,7 @@ This page provide's an overview of rrooding's contribution to the AESD Final Pro
 
 # Video Outline
 
-See <TODO: insert link to video>
+See [https://youtube.com/shorts/EeIdRbHeGTA](https://youtube.com/shorts/EeIdRbHeGTA)
 
 The video demonstrates:
 
